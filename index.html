@@ -3,35 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lukas Petervary | Portfolio</title>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Lukas Petervary | Redirecting...</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
   <script src="/assets/js/StaticPartial.js"></script>
+  <script>
+    window.location.href = "/home";
+  </script>
 </head>
-<body>
-  <static-partial src="/assets/partials/header.html" params="root=../Lukas-Petervary.github.io"></static-partial>
-
-  <section class="hero bg-gradient">
-    <h1 class="hero-title">Lukas Petervary</h1>
-    <p class="hero-subtitle">Computer Science & Mathematics</p>
-    <div class="buttons">
-      <a href="resume/index.html" class="btn">View Resume</a>
-      <a href="projects/index.html" class="btn">View Projects</a>
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <h2>About Me</h2>
-    <p style="width:60%">Computer Science & Mathematics dual major at RPI with hands-on experience in machine learning, quantum computing, and full-stack
-      development. Skilled in Java, C++, Python, and various DevOps with a track record of delivering production-ready code and research-grade
-      applications. Proven leadership and teamwork skills, seeking internships/co-ops in software engineering or machine learning.</p>
-  </section>
-
-  <section id="projects-preview" class="section">
-    <h2>Featured Projects</h2>
-    <div id="project-grid" data-max-items="2"></div>
-  </section>
-
-  <static-partial src="assets/partials/footer.html"></static-partial>
+<body style="display: flex; flex-direction: column; height: 100vh;">
+  <static-partial src="/assets/partials/header.html"></static-partial>
+  <div style="display: flex; justify-content: center; align-items: center; height: 100%">
+    <p class="hero-subtitle">Redirecting to <a href="/home">/home</a>...</p>
+  </div>
+  <static-partial src="/assets/partials/footer.html"></static-partial>
   <script src="/assets/js/main.js"></script>
 </body>
 </html>
