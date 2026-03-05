@@ -1,0 +1,20 @@
+[
+  {
+    "title": "W4Benchmark",
+    "description": "Rest API for Thermochemical Dataset distribution and research repository.",
+    "image": "assets/images/project1.png",
+    "link": "https://w4dataset.foci.rpi.edu/"
+  },
+  {
+    "title": "W4Dataset",
+    "description": "PyPI Library for parsing and iterating on dataset delivery from W4Benchmark.",
+    "image": "assets/images/project2.png",
+    "link": "https://github.com/Lukas-Petervary/w4benchmark"
+  },
+  {
+    "title": "Wraps",
+    "description": "Peer-to-Peer Listen Together web app that supports queueing from many music apps.",
+    "image": "assets/images/project2.png",
+    "link": "https://github.com/Lukas-Petervary/Wraps"
+  }
+]
