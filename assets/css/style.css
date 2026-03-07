@@ -53,6 +53,24 @@ header nav a:hover {
   color: var(--accent-color-primary);
 }
 
+.logo img {
+  min-width: 3rem;
+  max-width: 150px;
+  height: auto;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: inherit;
+  white-space: nowrap; /* prevents line breaks in links */
+}
+
 .hero {
   text-align: center;
   padding: 4rem 1rem;

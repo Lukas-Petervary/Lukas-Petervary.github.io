@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+    <path d="M8 4 H56 L60 8 V56 H12 L4 48 V8 Z"
+          fill="#4338ca"
+          stroke="currentColor"
+          stroke-width="4"
+          stroke-linejoin="round"/>
+    <path d="M18 16 V44 H30"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="5"
+          stroke-linecap="round"/>
+    <path d="M30 16 V44"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="5"
+          stroke-linecap="round"/>
+    <path d="M30 16 H44
+           Q52 16 52 24
+           Q52 32 44 32
+           H34"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="5"
+          stroke-linecap="round"/>
+    <circle cx="34" cy="32" r="2.5" fill="currentColor"/>
+</svg>
