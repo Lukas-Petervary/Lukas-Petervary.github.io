@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       projectItem.classList.add('project-item');
 
       projectItem.innerHTML = `
-      <img src="${project.image}" alt="${project.title}">
+      <img src="${project.image}" alt="${project.title}" onerror="this.style.display='none';">
       <h3>${project.title}</h3>
       <p>${project.description}</p>
       <a href="${project.link}" target="_blank" rel="noopener noreferrer" class="btn">See More</a>
