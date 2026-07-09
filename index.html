@@ -3,20 +3,230 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lukas Petervary | Redirecting...</title>
-  <link rel="stylesheet" href="/assets/css/style.css">
-  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
-  <script src="/assets/js/StaticPartial.js"></script>
-  <script>
-    window.location.href = "/home";
+  <title>Lukas Petervary — Systems &amp; HPC Engineer</title>
+  <meta name="description" content="Lukas Petervary — Computer Science and Mathematics student specializing in GPU-accelerated numerical methods and research computing infrastructure at Rensselaer Polytechnic Institute.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lukas Petervary">
+  <meta property="og:title" content="Lukas Petervary — Systems &amp; HPC Engineer">
+  <meta property="og:description" content="Computer Science and Mathematics student specializing in GPU-accelerated numerical methods and research computing infrastructure at Rensselaer Polytechnic Institute.">
+  <meta property="og:image" content="https://lukas-petervary.github.io/assets/og-image.png">
+  <meta property="og:url" content="https://lukas-petervary.github.io/">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lukas Petervary — Systems &amp; HPC Engineer">
+  <meta name="twitter:description" content="Computer Science and Mathematics student specializing in GPU-accelerated numerical methods and research computing infrastructure.">
+  <meta name="twitter:image" content="https://lukas-petervary.github.io/assets/og-image.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
   </script>
 </head>
-<body style="display: flex; flex-direction: column; height: 100vh;">
-  <static-partial src="/assets/partials/header.html"></static-partial>
-  <div style="display: flex; justify-content: center; align-items: center; height: 100%">
-    <p class="hero-subtitle">Redirecting to <a href="/home">/home</a>...</p>
+<body>
+
+<div class="grain"></div>
+
+<nav class="topnav" id="topnav">
+  <a class="brand" href="#top">LP</a>
+  <div class="nav-links">
+    <a href="#research">research</a>
+    <a href="#experience">experience</a>
+    <a href="#projects">projects</a>
+    <a href="#skills">skills</a>
+    <a href="#contact">contact</a>
   </div>
-  <static-partial src="/assets/partials/footer.html"></static-partial>
-  <script src="/assets/js/main.js"></script>
+  <a class="btn-ghost" href="assets/LukasPetervary-resume.pdf" target="_blank" rel="noopener">resume.pdf</a>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-content">
+    <p class="eyebrow mono">// systems and hpc engineer</p>
+    <h1 class="hero-title">Lukas<br>Petervary</h1>
+    <p class="hero-sub">
+      A Computer Science and Mathematics student specializing in
+      GPU-accelerated numerical methods and research computing
+      infrastructure. Recent work includes a CUDA-accelerated eigensolver
+      and a production API adopted by IBM-affiliated researchers.
+    </p>
+    <div class="hero-meta mono">
+      <span>RPI &middot; B.S. CS + Math</span>
+      <span class="dot">&middot;</span>
+      <span>Troy, NY</span>
+      <span class="dot">&middot;</span>
+      <span>Grad 2027</span>
+    </div>
+  </div>
+  <div class="scroll-cue mono" aria-hidden="true">
+    <span>scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</header>
+
+<main>
+
+  <section class="section intro" id="about">
+    <div class="intro-grid">
+      <p class="section-label mono">// summary</p>
+      <p class="intro-text">
+        I am a Computer Science and Mathematics student at Rensselaer Polytechnic Institute.
+        My work centers on two areas: GPU-accelerated numerical methods research, and the
+        systems engineering that supports computational research infrastructure. This has
+        included re-engineering a Davidson eigensolver for CUDA execution, and designing the
+        REST API that now serves thermochemical datasets to computational chemists
+        collaborating with IBM &mdash; work presented at the Supercomputing 2025 conference (SC25).
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="research">
+    <p class="section-label mono">// research</p>
+    <div class="entries">
+
+      <article class="entry reveal">
+        <div class="entry-head">
+          <h3>Selected Basis Diagonalization &mdash; CUDA Optimization</h3>
+          <span class="entry-date mono">Jan 2026 &mdash; Present</span>
+        </div>
+        <p class="entry-org">Rensselaer Polytechnic Institute</p>
+        <ul>
+          <li>Re-engineered a Davidson eigensolver into a GPU-accelerated implementation targeting large-scale eigenvalue problems.</li>
+          <li>Designed a scalable parallel execution strategy that leverages GPU resources while minimizing synchronization overhead.</li>
+          <li>Optimized memory access patterns and reduced host-device transfer costs to improve runtime efficiency.</li>
+          <li>Evaluated performance tradeoffs between distributed CPU scaling and GPU acceleration on AiMOS HPC systems.</li>
+        </ul>
+      </article>
+
+      <article class="entry reveal">
+        <div class="entry-head">
+          <h3>W4API &amp; W4Benchmark &mdash; Systems Engineer</h3>
+          <span class="entry-date mono">Jan 2025 &mdash; Jan 2026</span>
+        </div>
+        <p class="entry-org">Rensselaer Polytechnic Institute &middot; funded collaboration with IBM</p>
+        <ul>
+          <li>Sole architect and developer of a production-grade REST API serving curated thermochemical datasets to computational chemistry researchers.</li>
+          <li>Designed backend infrastructure supporting dataset versioning, structured queries, validation pipelines, and reproducible benchmarking workflows.</li>
+          <li>Implemented a secure submission framework enabling external research groups to contribute runtime data.</li>
+          <li>Authored and published the W4Dataset Python library on PyPI to integrate research datasets into numerical computing environments.</li>
+          <li>Built a containerized deployment pipeline with automated testing and controlled release workflows.</li>
+          <li>Collaborated directly with IBM clients and RPI IT to provision, deploy, and maintain research infrastructure.</li>
+          <li>Presented the system architecture and benchmarking framework at Supercomputing 2025 (SC25).</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <p class="section-label mono">// experience</p>
+    <div class="entries">
+      <article class="entry reveal">
+        <div class="entry-head">
+          <h3>Machine Learning Intern</h3>
+          <span class="entry-date mono">Jun 2022 &mdash; Aug 2022</span>
+        </div>
+        <p class="entry-org">The Boeing Company</p>
+        <ul>
+          <li>Developed a Python-based machine learning model for semantic analysis of engineering failure reports.</li>
+          <li>Integrated a transformer-based NLP architecture for contextual entity extraction and state classification.</li>
+          <li>Built preprocessing, feature engineering, and evaluation pipelines for large-scale technical datasets.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="edu-block reveal">
+      <p class="section-label mono small">// education</p>
+      <div class="edu-row">
+        <div>
+          <h3>Rensselaer Polytechnic Institute</h3>
+          <p class="entry-org">B.S. Computer Science &middot; B.S. Mathematics &middot; Economics Minor</p>
+          <p class="coursework">Parallel Programming &middot; Numerical Methods &middot; Operating Systems &middot; Computer Architecture</p>
+        </div>
+        <div class="edu-meta mono">
+          <span>May 2027</span>
+          <span>GPA 3.5</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <p class="section-label mono">// projects</p>
+    <div id="project-grid" class="project-grid"></div>
+  </section>
+
+  <section class="section" id="skills">
+    <p class="section-label mono">// skills</p>
+    <div class="skills-grid">
+      <div class="skill-col reveal">
+        <h4 class="mono">languages</h4>
+        <p>C &middot; C++ &middot; CUDA &middot; Python &middot; Java &middot; JavaScript &middot; MATLAB &middot; Prolog</p>
+      </div>
+      <div class="skill-col reveal">
+        <h4 class="mono">parallel &amp; hpc</h4>
+        <p>MPI &middot; CUDA kernel / GPU programming &middot; distributed computation models</p>
+      </div>
+      <div class="skill-col reveal">
+        <h4 class="mono">systems engineering</h4>
+        <p>REST API architecture &middot; data validation &middot; containerized deployment &middot; CI/CD automation</p>
+      </div>
+      <div class="skill-col reveal">
+        <h4 class="mono">tools</h4>
+        <p>Linux &middot; Git &middot; Docker &middot; GitHub Actions &middot; Azure &middot; AWS</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <p class="section-label mono">// contact</p>
+    <h2 class="contact-title">Currently seeking research and engineering opportunities in systems and HPC.</h2>
+    <div class="contact-links">
+      <a href="mailto:lukas.at.petervary@gmail.com" class="contact-link">
+        <span class="mono">email</span>
+        <span>lukas.at.petervary@gmail.com</span>
+      </a>
+      <a href="https://linkedin.com/in/lukas-petervary" target="_blank" rel="noopener" class="contact-link">
+        <span class="mono">linkedin</span>
+        <span>/in/lukas-petervary</span>
+      </a>
+      <a href="https://github.com/Lukas-Petervary" target="_blank" rel="noopener" class="contact-link">
+        <span class="mono">github</span>
+        <span>@Lukas-Petervary</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer mono">
+  <span>&copy; 2026 Lukas Petervary</span>
+  <span>Built with Three.js. Deployed via GitHub Pages.</span>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+<!--
+  Analytics (optional): GoatCounter — free, cookie-free, no consent banner
+  needed. To enable:
+    1. Create a free account at https://www.goatcounter.com
+    2. You'll get a site code, e.g. "lukaspetervary"
+    3. Uncomment the script below and replace YOUR-CODE with that site code
+    4. View visit counts anytime at https://YOUR-CODE.goatcounter.com
+
+  <script data-goatcounter="https://YOUR-CODE.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+-->
 </body>
 </html>

@@ -1,38 +1,44 @@
 [
   {
     "title": "CUDA Selected Basis Diagonalization",
-    "description": "Re-engineered Davidson eigensolver into GPU-accelerated implementation targeting large-scale eigenvalue problems.",
-    "image": "_",
+    "tag": "GPU / HPC",
+    "description": "Re-engineered a Davidson eigensolver into a GPU-accelerated implementation targeting large-scale eigenvalue problems, evaluated against distributed CPU scaling on AiMOS HPC systems.",
+    "stack": ["CUDA", "C++", "Parallel Computing"],
     "link": "https://github.com/Lukas-Petervary/cuda_sbd"
   },
   {
-    "title": "W4Benchmark",
-    "description": "Rest API for Thermochemical Dataset distribution and research repository.",
-    "image": "_",
+    "title": "W4API",
+    "tag": "Systems / API",
+    "description": "Production-grade REST API serving curated thermochemical datasets to computational chemistry researchers, built solo and funded through an IBM collaboration.",
+    "stack": ["REST API", "Python", "CI/CD"],
     "link": "https://w4.quantummanybody.com/"
   },
   {
-    "title": "W4Dataset",
-    "description": "PyPI Library for parsing and iterating on dataset delivery from W4Benchmark.",
-    "image": "_",
+    "title": "W4Benchmark",
+    "tag": "Library / PyPI",
+    "description": "Python library published on PyPI for parsing and iterating on dataset delivery from W4Benchmark, integrating research data directly into numerical computing environments.",
+    "stack": ["Python", "PyPI", "Data Pipelines"],
     "link": "https://github.com/Lukas-Petervary/w4benchmark"
   },
   {
     "title": "CpUDA",
-    "description": "C library implementing CUDA-style kernel programming model executed on CPUs using process-level parallelism.",
-    "image": "_",
-    "link": "_"
+    "tag": "Systems / Runtime",
+    "description": "C library implementing a CUDA-style kernel programming model executed on CPUs via process-level parallelism, with a scheduler coordinating worker processes over fork() and pipe().",
+    "stack": ["C", "IPC", "Scheduling"],
+    "link": null
   },
   {
     "title": "Wraps",
-    "description": "Peer-to-Peer Listen Together web app that supports queueing from many music apps.",
-    "image": "_",
+    "tag": "Networking",
+    "description": "Peer-to-peer listen-together web app supporting synchronized media playback and queueing across multiple streaming providers via a modular abstraction layer.",
+    "stack": ["WebSockets", "P2P", "JavaScript"],
     "link": "https://github.com/Lukas-Petervary/Wraps"
   },
   {
     "title": "LEGUP Submission Encryption",
-    "description": "Implemented security mechanisms to prevent solution tampering and state manipulation of Java-based logic engine supporting formal proof construction .",
-    "image": "_",
+    "tag": "Open Source",
+    "description": "Implemented security mechanisms preventing solution tampering and state manipulation in a Java-based logic engine for formal proof construction.",
+    "stack": ["Java", "Security"],
     "link": "https://github.com/Lukas-Petervary/LEGUP-RCOS-FORK"
   }
 ]
